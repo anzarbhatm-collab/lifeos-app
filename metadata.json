@@ -1,0 +1,6 @@
+{
+  "name": "LIFEOS",
+  "description": "All-in-one offline-first personal life manager for Indian students — daily planner, school & exam tracker, ₹ finance manager, coding lab, habits, Pomodoro timer, notes, and AI study assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
